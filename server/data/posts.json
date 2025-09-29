@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "First Post",
+    "body": "This is the description of the first post updated",
+    "author": "Fred",
+    "createdAt": "2024-01-15T20:25:09.000Z",
+    "updatedAt": "2025-09-29T03:32:00.197Z"
+  },
+  {
+    "id": 2,
+    "title": "Second Post",
+    "body": "Hoping to work on backend with JSON file persistence.",
+    "author": "Harrison",
+    "createdAt": "2024-02-20T14:10:30.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Third Post",
+    "body": "Another cool post with JSON persistence!",
+    "author": "Eli",
+    "createdAt": "2024-03-05T09:45:00.000Z"
+  },
+  {
+    "title": "Group 3 Avengers",
+    "body": "Harrison, Fred and Co will be building a simple blog page with node.js and db.json",
+    "id": 6,
+    "createdAt": "2025-09-29T01:40:55.427Z",
+    "author": "Myers",
+    "updatedAt": "2025-09-29T04:25:10.860Z"
+  }
+]
